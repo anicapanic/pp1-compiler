@@ -76,6 +76,4 @@ With those files in place:
 - Classes, records, `for` loops and logical negation (`!`) are not implemented.
 - Recursive calls are rejected when the method has parameters.
 - `len` accepts sets but rejects arrays. For a set it returns the capacity, not the number of elements.
-- `union` adds to the target set without clearing it first.
-- After a syntax error the compiler stops instead of recovering. Lexical errors are only reported and do not stop compilation.
 - Source files must use Windows (CRLF) line endings.
